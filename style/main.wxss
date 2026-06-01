@@ -6,7 +6,6 @@
     line-height: 1.8;
     word-wrap: break-word;
     word-break: normal;
-    text-align:justify;
 }
 
 .h2w__main {
@@ -155,6 +154,7 @@
     white-space: nowrap;
     overflow-x: auto;
     tab-size:4;
+    text-align: left;
 }
 .h2w__pre .h2w__p {
     margin:0;
@@ -201,6 +201,7 @@
     /* width: 9999px; */
     display: block;
     font-size: 80%;
+    text-align: left;
 }
 
 /**列表**/
@@ -269,6 +270,7 @@
 /**块元素**/
 .h2w__p {
     margin: 20rpx 0 20rpx 0;
+    text-align: justify;
 }
 
 .h2w__blockquote {

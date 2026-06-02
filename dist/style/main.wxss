@@ -6,7 +6,6 @@
     line-height: 1.8;
     word-wrap: break-word;
     word-break: normal;
-    text-align:justify;
 }
 
 .h2w__main {
@@ -36,6 +35,7 @@
 .h2w__g-emoji,
 .h2w__mark,
 .h2w__u,
+.h2w__navigatorParent,
 .h2w__ins {
     display:inline;
 }
@@ -154,6 +154,7 @@
     white-space: nowrap;
     overflow-x: auto;
     tab-size:4;
+    text-align: left;
 }
 .h2w__pre .h2w__p {
     margin:0;
@@ -200,6 +201,7 @@
     /* width: 9999px; */
     display: block;
     font-size: 80%;
+    text-align: left;
 }
 
 /**列表**/
@@ -268,6 +270,7 @@
 /**块元素**/
 .h2w__p {
     margin: 20rpx 0 20rpx 0;
+    text-align: justify;
 }
 
 .h2w__blockquote {
@@ -279,6 +282,7 @@
 /**内连元素**/
 .h2w__a,
 .h2w__span,
+.h2w__s,
 .h2w__b,
 .h2w__strong,
 .h2w__i,
